@@ -48,3 +48,7 @@ This SOP applies to all team members involved in app development, including deve
    Share release notes and the Changelog with relevant stakeholders, including team members, project managers, and testers, to keep everyone informed about the changes.
 1. ### Updating Documentation: 
    Update the app's documentation, user guides, and any external references affected by the version changes.
+
+Version controlling need to be documented for all teams using the below template
+
+[Template Link](https://docs.google.com/spreadsheets/d/1OfNwlOIbbnV8saY8i7-QLw-jLm3ndcJ4XWjRrw4s0yo/edit?usp=sharing)
