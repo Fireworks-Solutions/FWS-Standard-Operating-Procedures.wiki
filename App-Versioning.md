@@ -1,8 +1,12 @@
 ## Purpose
 The purpose of this SOP is to provide guidelines for versioning apps using Markdown. Consistent versioning helps track changes, facilitate collaboration, and ensure proper documentation.
 
+***
+
 ## Scope
 This SOP applies to all team members involved in app development, including developers, project managers, and documentation personnel.
+
+***
 
 ## Definitions
 * ### App Version: 
@@ -13,6 +17,8 @@ This SOP applies to all team members involved in app development, including deve
   Signifies minor updates, new features, or improvements that maintain backward compatibility.
 * ### PATCH: 
   Denotes bug fixes, patches, or small updates without altering the functionality or introducing new features.
+
+***
 
 ## Procedure
 1. ### Versioning Format: 
@@ -49,6 +55,9 @@ This SOP applies to all team members involved in app development, including deve
 1. ### Updating Documentation: 
    Update the app's documentation, user guides, and any external references affected by the version changes.
 
+***
+
+## Project Management Version Template
 Version controlling need to be documented for all teams using the below template
 
 [Template Link](https://docs.google.com/spreadsheets/d/1OfNwlOIbbnV8saY8i7-QLw-jLm3ndcJ4XWjRrw4s0yo/edit?usp=sharing)
