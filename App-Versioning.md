@@ -55,6 +55,17 @@ This SOP applies to all team members involved in app development, including deve
 1. ### Updating Documentation: 
    Update the app's documentation, user guides, and any external references affected by the version changes.
 
+
+***
+
+We will have three servers dedicated to our major projects: development, staging, and production. Each server will serve a specific purpose in the software development lifecycle.
+
+For development builds, a suffix of "Dev" will be added to the version number. For example, a development build may be labeled as "1.0.3 Dev." These builds will always be generated and distributed through Diawi since we will not have an App Store or Play Store setup specifically for development purposes.
+
+Staging builds, on the other hand, will have a suffix of "Staging" added to the version number. For instance, a staging build may be labeled as "1.0.3 Staging." Depending on the client's requirements, the build will either be uploaded to TestFlight and Play Store Beta within the Fireworks Solutions App Store and Play Store only if the client has their own Play Store and App Store accounts. If the app has not yet gone live and the client does not have their own Play Store and App Store accounts, the staging builds will remain within Fireworks Play Store and App Store until the app goes live. Once the build is live, we will fall back to using Diawi for staging purposes when clients do not have their own Play Store and App Store accounts.
+
+Production builds, which are the final, release-ready versions, will not have any suffix. Only the version number will be included. These builds will be deployed either directly to the client or through the Fireworks Play Store or App Store, depending on the specific requirements and agreements in place.
+
 ***
 
 ## Project Management Version Template
