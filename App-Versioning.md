@@ -66,6 +66,8 @@ Staging builds, on the other hand, will have a suffix of "Staging" added to the 
 
 Production builds, which are the final, release-ready versions, will not have any suffix. Only the version number will be included. These builds will be deployed either directly to the client or through the Fireworks Play Store or App Store, depending on the specific requirements and agreements in place.
 
+For web applications the above same applies but instead of play store and app store it will be based on the server.
+
 ***
 
 ## Project Management Version Template
