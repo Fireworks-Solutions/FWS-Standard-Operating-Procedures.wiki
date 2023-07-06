@@ -1,3 +1,5 @@
+The responsibilities of a Project Manager can vary depending on the organization and project-specific requirements. However, here are some common responsibilities associated with the role of a Project Manager:
+
 1. ### Project Planning: 
    The Project Manager is responsible for developing a comprehensive project plan, including defining project objectives, scope, deliverables, timelines, and resource requirements. They collaborate with stakeholders to establish project goals and ensure alignment with organizational objectives.
 
