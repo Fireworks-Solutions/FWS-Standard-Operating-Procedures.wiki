@@ -1,4 +1,4 @@
-Support for Projcts ( version 1.0 )
+Support for Projects ( version 1.0 )
 1. Clients team to Get user to do screen recording / screenshot of :
     * the issue, 
     * Transaction ID, Receipt ID, Reward, Settings, Username and other settings 
