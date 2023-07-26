@@ -1,5 +1,5 @@
 ## General Guidelines:
-* All employees must thoroughly read and understand this SOP.
+* All employees must thoroughly read and understand the SOP's set.
 * Any questions or clarifications about the SOP should be addressed to the immediate supervisor or the Human Resources department.
 
 ## Compliance with SOP:
